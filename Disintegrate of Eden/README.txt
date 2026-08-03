@@ -13,3 +13,8 @@ To access these magic shape, please access the Discord link below.
 
 > Link: https://discord.com/channels/706419279767142500/706419407198355476/914740224234516490
 > Discord channel link: https://discord.gg/p9JMBVBsb9
+
+____________________
+
+
+CC BY-SA 4.0
