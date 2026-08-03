@@ -88,7 +88,7 @@
     "disableV15Features": false
   },
   "actions": [
-    {"floor":0,"eventType":"EditorComment","comment":"레벨 폴더 내의 README.txt를 읽어주세요!\n\nPlease read README.txt on the level folder!"},
+    {"floor":0,"eventType":"EditorComment","comment":"Chart by HaeengIn\nYouTube: https://youtube.com/@haeengin\nWebsite: https://haeengin.com\n\nCC BY-SA 4.0\n\nDO NOT DELETE THIS COMMENT!"},
     {"floor":1,"eventType":"SetSpeed","speedType":"Multiplier","beatsPerMinute":306.6666,"bpmMultiplier":1.333333,"angleOffset":0},
     {"floor":1,"eventType":"Twirl"},
     {"floor":1,"eventType":"Hide","hideJudgment":false,"hideTileIcon":true},
