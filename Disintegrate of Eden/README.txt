@@ -1,3 +1,10 @@
+Chart by HaeengIn
+YouTube: https://youtube.com/@haeengin
+Website: https://haeengin.com
+
+____________________
+
+
 0번째 타일부터 60번째 타일까지의 마법진은 디스코드 '마법진 공유소' 서버의 마법진을 사용하였습니다.
 해당 마법진으로 이동하려는 경우, 아래의 디스코드 링크에 접속해주세요.
 
