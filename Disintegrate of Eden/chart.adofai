@@ -547,7 +547,7 @@
     {"floor":866,"eventType":"ColorTrack","trackColorType":"Single","trackColor":"dd7a7aff","secondaryTrackColor":"debb7bff","trackColorAnimDuration":2,"trackColorPulse":"Forward","trackPulseLength":12,"trackStyle":"Neon","trackTexture":"","trackTextureScale":1,"trackGlowIntensity":0,"justThisTile":false},
     {"floor":866,"eventType":"ScaleRadius","scale":83.33332},
     {"floor":866,"eventType":"PositionTrack","relativeTo":[0,"ThisTile"],"scale":83.33332,"justThisTile":false,"editorOnly":false},
-    {"floor":866,"eventType":"MoveCamera","duration":16,"position":[null,null],"zoom":500,"angleOffset":0,"ease":"InCirc","eventTag":""},
+    {"floor":866,"eventType":"MoveCamera","duration":16,"position":[null,null],"zoom":1000,"angleOffset":0,"ease":"InCirc","eventTag":""},
     {"floor":868,"eventType":"Twirl"},
     {"floor":870,"eventType":"Twirl"},
     {"floor":870,"eventType":"ScaleRadius","scale":85.41666},
